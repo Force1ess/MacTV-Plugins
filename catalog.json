@@ -13,17 +13,6 @@
         "en": "Steam Big Picture",
         "zh-Hans": "Steam 大屏"
       }
-    },
-    {
-      "id": "community.macnativegames",
-      "name": "MacNativeGames",
-      "version": "0.1.0",
-      "apiVersion": 2,
-      "directory": "macnativegames",
-      "localizedNames": {
-        "en": "Native Games",
-        "zh-Hans": "原生游戏"
-      }
     }
   ]
 }
