@@ -33,7 +33,7 @@ export interface Host {
   readonly apiVersion:2;
   readonly sessionAvailable:boolean;
   readonly limits:Readonly<{maxRequests:number;maxConcurrency:number;timeoutMS:number;maxPayloadBytes:number}>;
-  library(service:'photos'|'music',input?:Input):Promise<Page>;
+  library(service:'photos'|'music'|'macnativegames',input?:Input):Promise<Page>;
   fetchJSON(url:string,options?:{authenticated?:boolean;captureSession?:boolean;method?:'GET'|'POST';body?:Record<string,unknown>}):Promise<unknown>;
 }
 export const API_VERSION:2;

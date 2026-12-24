@@ -1,0 +1,27 @@
+{
+  "id": "community.macnativegames",
+  "name": "MacNativeGames",
+  "version": "0.1.0",
+  "apiVersion": 2,
+  "entry": "plugin.js",
+  "domains": [],
+  "capabilities": [
+    "browse",
+    "search",
+    "library"
+  ],
+  "nativeLibraries": [
+    "macnativegames"
+  ],
+  "presentation": {
+    "symbol": "gamecontroller.fill",
+    "tint": "blue",
+    "summary": "畅玩 MacNativeGames 原生游戏，退出自动返回 MacTV",
+    "availability": "preview",
+    "showOnHome": true
+  },
+  "localizedNames": {
+    "en": "Native Games",
+    "zh-Hans": "原生游戏"
+  }
+}
