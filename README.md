@@ -6,4 +6,4 @@ Install [Steam Big Picture](steam/README.md) from the official plugin source in 
 
 The plugin catalog and packages are hosted directly in this Git repository. To develop a plugin, see the [SDK](sdk/README.md). Run `npm test` to check the packages and SDK.
 
-[GPL-3.0](LICENSE)
+[MITNC-1.1](LICENSE)

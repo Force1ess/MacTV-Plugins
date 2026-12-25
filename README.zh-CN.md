@@ -6,4 +6,4 @@
 
 插件目录和安装文件直接从这个 Git 仓库读取。开发插件请看 [SDK](sdk/README.md)，运行 `npm test` 检查插件和 SDK。
 
-[GPL-3.0](LICENSE)
+[MITNC-1.1](LICENSE)
